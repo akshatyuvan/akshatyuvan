@@ -19,7 +19,7 @@
 |:--|:--|
 | **Architecture** | B.Tech Information Technology · Manipal Institute of Technology · `2023 → 2027` |
 | **Pre-training** | Data Structures & Algorithms (C++) · Machine Learning · Data Mining · DBMS · OS |
-| **Fine-tuned on** | Agentic AI & RAG · Explainable ML · Computer Vision · Audio Deep Learning · ML Systems |
+| **Fine-tuned on** | LLMs, Agentic AI & RAG · Explainable ML · Computer Vision · Audio Deep Learning · ML Systems |
 | **Research** | 2 × first-author papers (Taylor & Francis *Future Science OA*, under review · conference paper) |
 | **Known strengths** | Finding data leakage, shortcut learning and real bottlenecks *before* reporting a number |
 | **Intended use** | ML Engineer · Applied Scientist · SDE |
