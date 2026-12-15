@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#db2777"/>
+      <stop offset="0.5" stop-color="#9333ea"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e0538" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#12021f" stop-opacity="0.85"/>
+    </linearGradient>
+    
+
+    <mask id="outside" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="280">
+      <rect width="1200" height="280" fill="#fff"/>
+      <g fill="#000"><g>
+        <animateTransform attributeName="transform" type="translate" values="0 205; 0 92; 0 205" keyTimes="0;0.5;1" dur="7s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <path d="M0 0 C 75 -22 150 -22 225 0 S 375 22 450 0 S 600 -22 675 0 S 825 22 900 0 S 1050 -22 1125 0 S 1275 22 1350 0 S 1500 -22 1575 0 S 1725 22 1800 0 S 1950 -22 2025 0 S 2175 22 2250 0 S 2400 -22 2475 0 L 2475 400 L 0 400 Z">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="9s" repeatCount="indefinite"/>
+        </path>
+      </g></g>
+    </mask>
+    <mask id="inside" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="280">
+      <g fill="#fff"><g>
+        <animateTransform attributeName="transform" type="translate" values="0 205; 0 92; 0 205" keyTimes="0;0.5;1" dur="7s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <path d="M0 0 C 75 -22 150 -22 225 0 S 375 22 450 0 S 600 -22 675 0 S 825 22 900 0 S 1050 -22 1125 0 S 1275 22 1350 0 S 1500 -22 1575 0 S 1725 22 1800 0 S 1950 -22 2025 0 S 2175 22 2250 0 S 2400 -22 2475 0 L 2475 400 L 0 400 Z">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="9s" repeatCount="indefinite"/>
+        </path>
+      </g></g>
+    </mask>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+
+  <!-- back wave for depth -->
+  <g opacity="0.18">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 150; 0 110; 0 150" dur="7s" repeatCount="indefinite"/>
+      <path fill="#ffffff" d="M0 0 C 100 -16 200 -16 300 0 S 500 16 600 0 S 800 -16 900 0 S 1100 16 1200 0 S 1400 -16 1500 0 S 1700 16 1800 0 S 2000 -16 2100 0 S 2300 16 2400 0 L 2400 400 L 0 400 Z">
+        <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <!-- name: solid where above the wave -->
+  <g mask="url(#outside)">
+    <text x="600" y="148" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" fill="#ffffff" letter-spacing="1">Akshat Yuvan</text>
+  </g>
+
+  <!-- the wave itself -->
+  <g fill="url(#waveFill)"><g>
+        <animateTransform attributeName="transform" type="translate" values="0 205; 0 92; 0 205" keyTimes="0;0.5;1" dur="7s" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" repeatCount="indefinite"/>
+        <path d="M0 0 C 75 -22 150 -22 225 0 S 375 22 450 0 S 600 -22 675 0 S 825 22 900 0 S 1050 -22 1125 0 S 1275 22 1350 0 S 1500 -22 1575 0 S 1725 22 1800 0 S 1950 -22 2025 0 S 2175 22 2250 0 S 2400 -22 2475 0 L 2475 400 L 0 400 Z">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="9s" repeatCount="indefinite"/>
+        </path>
+      </g></g>
+
+  <!-- name: outlined where inside the wave -->
+  <g mask="url(#inside)">
+    <text x="600" y="148" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" fill="none" stroke="#f5d0fe" stroke-width="2.4" letter-spacing="1">Akshat Yuvan</text>
+  </g>
+
+  <text x="600" y="232" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff" fill-opacity="0.92" letter-spacing="0.5">Machine Learning Engineer • Agentic AI • Explainable ML</text>
+</svg>
