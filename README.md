@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,50:9333ea,100:4c1d95&height=210&section=header&text=Akshat%20Yuvan&fontSize=58&fontColor=ffffff&animation=scaleIn&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Explainable%20ML&descAlignY=58&descSize=18" />
+<img width="100%" src="./assets/banner.svg" alt="Akshat Yuvan" />
 
 <div align="center">
 
