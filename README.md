@@ -29,17 +29,17 @@
 ## 📈 Training log
 
 ```text
-$ python train.py --model akshat-yuvan --objective "build ML that holds up"
+$ python train.py --model akshat-yuvan
 
-[epoch 01]  Zestl (Zvolv) · Python Engineer Intern ......... shipped HR workflow automation for an enterprise client
-[epoch 02]  TNBC XAI paper · first author .................. found test leakage → 25-fold nested CV · ROC-AUC 0.89
-[epoch 03]  Stock LSTM paper · first author ................ FinVADER sentiment cut TSLA MSE by 14.9%
-[epoch 04]  Amazon ML Challenge 2026 ....................... macro F0.5 0.973 · Top 1000
-[epoch 05]  Autonomous Preprocessing Agent ................. QLoRA Critic accuracy 59% → 98%
-[epoch 06]  Microsoft AI Unlocked Hackathon 2026 ........... Top 250 (KaptNotes)
-[epoch 07]  Harvard HPAIR Asia Conference 2026 ............. selected delegate
+[epoch 01]  Zvolv · Python Engineer Intern ... HR automation shipped
+[epoch 02]  TNBC XAI paper · 1st author ...... leakage fixed · AUC 0.89
+[epoch 03]  Stock LSTM paper · 1st author .... TSLA MSE −14.9%
+[epoch 04]  Amazon ML Challenge 2026 ......... F0.5 0.973 · Top 1000
+[epoch 05]  Preprocessing Agent .............. Critic acc 59% → 98%
+[epoch 06]  Microsoft AI Unlocked 2026 ....... Top 250 · KaptNotes
+[epoch 07]  Harvard HPAIR Asia 2026 .......... selected delegate
 
-✔ val_loss still decreasing · early stopping not triggered · training continues...
+✔ val_loss still decreasing · training continues...
 ```
 
 <br/>
