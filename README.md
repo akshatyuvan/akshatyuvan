@@ -7,7 +7,7 @@
 <a href="https://linkedin.com/in/akshat-yuvan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:akshatyuvan.work@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://orcid.org/0009-0006-8901-168X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Open%20to-ML%20Engineer%20roles-22C55E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-ML%20Engineer%20%C2%B7%20Applied%20Scientist%20%C2%B7%20SDE%20(ML)-22C55E?style=for-the-badge" />
 
 </div>
 
@@ -184,6 +184,8 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=akshatyuvan&style=flat-square&color=7C3AED&label=profile+views" />
+
+*Open to ML Engineer, Applied Scientist and SDE (ML) roles.*
 
 </div>
 
