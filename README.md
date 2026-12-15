@@ -175,17 +175,9 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 
 <br/>
 
-## 📊 Activity
+## 📊 Languages
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshatyuvan&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Commit%20activity" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akshatyuvan/akshatyuvan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akshatyuvan/akshatyuvan/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/akshatyuvan/akshatyuvan/output/github-snake-dark.svg" />
-</picture>
 
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatyuvan&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=RosettaX" />
 
