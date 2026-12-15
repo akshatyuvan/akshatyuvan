@@ -51,7 +51,7 @@ class AkshatYuvan:
 
 **Languages**
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,mysql,ts" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,mysql" />
 </p>
 
 **ML / DL**
