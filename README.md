@@ -183,7 +183,7 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=akshatyuvan&style=flat-square&color=EC4899&label=profile+views" />
+<img src="https://komarev.com/ghpvc/?username=akshatyuvan&style=flat-square&color=7C3AED&label=profile+views" />
 
 *Open to ML Engineer, Applied Scientist and SDE roles.*
 
