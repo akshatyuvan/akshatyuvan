@@ -44,6 +44,18 @@ $ python train.py --model akshat-yuvan
 
 <br/>
 
+## 📄 Publications
+
+> **Explainable Machine Learning for Triple Negative Breast Cancer Subtype Classification: A Repeated Nested Cross-Validation Study**<br/>
+> **A. Yuvan** (first author) · advisor Dr. Krishnaraj Chadaga · *Taylor & Francis, Future Science OA* · `under review`<br/>
+> Caught test data leaking into model selection, rebuilt evaluation as 25-fold repeated nested CV, benchmarked 8 classical models vs 8 tabular transformers.
+
+> **Sentiment-Augmented LSTM for Stock Price Prediction: A Retail Investor Protection Perspective**<br/>
+> **A. Yuvan** (first author) · advisor Dr. Satyajit Mahapatra · *conference paper* · `in progress`<br/>
+> Price-only vs sentiment-augmented stacked LSTMs on NVDA and TSLA over 10 seeds; FinVADER sentiment cut TSLA MSE by 14.9% (NVDA 0.6%).
+
+<br/>
+
 ## 🚀 Featured work
 
 <table>
@@ -53,7 +65,7 @@ $ python train.py --model akshat-yuvan
 ### 🤖 [Autonomous Preprocessing Agent](https://github.com/akshatyuvan/autonomous-preprocessing-agent)
 6-stage **LangGraph** agent that cleans tabular data. An LLM Critic reviews every step and can force a redo.
 
-`98%` Critic accuracy (vs 59% prompted) · `0.97–1.00` with corrective RAG · eval `794s → 426s`
+`98%` Critic accuracy (vs 59% prompted) · `0.97–1.00` with corrective RAG (p < 0.0001) · eval `794s → 426s`
 
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Llama%203.2%20QLoRA-8A2BE2?style=flat-square" /> <img src="https://img.shields.io/badge/ChromaDB%20%2B%20BM25-FF6446?style=flat-square" /> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
 
@@ -63,7 +75,7 @@ $ python train.py --model akshat-yuvan
 ### 🔍 [PCB Defect Detection · Kafka](https://github.com/akshatyuvan/pcb-defect)
 Real-time defect detection on **DeepPCB** with Grad-CAM, streamed through a crash-safe 3-partition Kafka pipeline.
 
-Docker image `5GB → 1.02GB` · build `404s → 70s` · load-tested to find the real bottleneck
+Docker image `5GB → 1.02GB` · build `404s → 70s` · stream fuzzing fixed `2` bugs · load test traced the bottleneck to the API worker, not Kafka
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
@@ -95,11 +107,11 @@ TabPFN ROC-AUC `0.89` · CatBoost `0.85` · 25-fold repeated nested CV
 <td width="50%" valign="top">
 
 ### 📝 [KaptNotes](https://github.com/akshatyuvan/KaptNotes)
-Tablet app that records lectures while students handwrite, then turns both into flashcards, quizzes and transcripts.
+Tablet app that records lectures while students write; **OCR** turns their handwriting into text for flashcards and quizzes.
 
 🏅 Microsoft AI Unlocked Hackathon 2026 · `Top 250`
 
-<img src="https://img.shields.io/badge/Generative%20AI-10B981?style=flat-square" /> <img src="https://img.shields.io/badge/Speech--to--Text-3B82F6?style=flat-square" />
+<img src="https://img.shields.io/badge/Generative%20AI-10B981?style=flat-square" /> <img src="https://img.shields.io/badge/OCR-3B82F6?style=flat-square" /> <img src="https://img.shields.io/badge/Speech%20Recording-0EA5E9?style=flat-square" />
 
 </td>
 <td width="50%" valign="top">
@@ -107,7 +119,7 @@ Tablet app that records lectures while students handwrite, then turns both into 
 ### 🏷️ Business Entity Resolution
 Amazon ML Challenge 2026: matched **1.7M businesses to 10M noisy records** across 3 countries with two-stage LightGBM.
 
-macro F0.5 `0.973` · recall `90.5% → 97.5%` via reverse-search blocking · `Top 1000`
+macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · recall `90.5% → 97.5%` · `Top 1000`
 
 <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
 
@@ -130,6 +142,8 @@ macro F0.5 `0.973` · recall `90.5% → 97.5%` via reverse-search blocking · `T
 <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" />
 <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SHAP%20%C2%B7%20LIME-6E40C9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OCR-3B82F6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/librosa-7C3AED?style=for-the-badge" />
 
 **LLMs & agents**<br/>
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
@@ -161,7 +175,17 @@ macro F0.5 `0.973` · recall `90.5% → 97.5%` via reverse-search blocking · `T
 
 <br/>
 
+## 📊 Activity
+
 <div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshatyuvan&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Commit%20activity" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akshatyuvan/akshatyuvan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akshatyuvan/akshatyuvan/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/akshatyuvan/akshatyuvan/output/github-snake-dark.svg" />
+</picture>
 
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatyuvan&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=RosettaX" />
 
