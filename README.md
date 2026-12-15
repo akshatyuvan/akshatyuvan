@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=F472B6&center=true&vCenter=true&width=760&lines=%3E+loading+weights...+done;%3E+building+LLM+agents+that+check+their+own+work;%3E+auditing+models+for+leakage+%26+shortcuts;%3E+shipping+ML+to+production+with+Kafka+%2B+Docker" alt="typing" />
+<img src="./assets/typing.svg" width="760" alt="typing" />
 
 <a href="https://linkedin.com/in/akshat-yuvan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:akshatyuvan.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
