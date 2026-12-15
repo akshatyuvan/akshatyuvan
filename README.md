@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=%3E+loading+weights...+done;%3E+building+LLM+agents+that+check+their+own+work;%3E+auditing+models+for+leakage+%26+shortcuts;%3E+shipping+ML+to+production+with+Kafka+%2B+Docker" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=F472B6&center=true&vCenter=true&width=760&lines=%3E+loading+weights...+done;%3E+building+LLM+agents+that+check+their+own+work;%3E+auditing+models+for+leakage+%26+shortcuts;%3E+shipping+ML+to+production+with+Kafka+%2B+Docker" alt="typing" />
 
 <a href="https://linkedin.com/in/akshat-yuvan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:akshatyuvan.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -183,7 +183,7 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=akshatyuvan&style=flat-square&color=7C3AED&label=profile+views" />
+<img src="https://komarev.com/ghpvc/?username=akshatyuvan&style=flat-square&color=EC4899&label=profile+views" />
 
 *Open to ML Engineer, Applied Scientist and SDE roles.*
 
