@@ -179,12 +179,11 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 
 <div align="center">
 
-*Training set: LeetCode · one batch a day · every accepted solution checkpointed to GitHub*
+*Training set: LeetCode · every accepted solution checkpointed to GitHub*
 
 <a href="https://leetcode.com/u/AkshatYuvan/"><img width="500" src="https://leetcard.jacoblin.cool/AkshatYuvan?theme=dark&font=JetBrains%20Mono&border=0&radius=12&ext=heatmap&colors=1a1b27,2e2a4a,e9d5ff,a78bfa,c084fc,22c55e,f59e0b,ef4444" alt="LeetCode stats" /></a>
 
 <a href="https://github.com/akshatyuvan/leetcode-solutions"><img src="https://img.shields.io/badge/checkpoints-leetcode--solutions-9333EA?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/optimizer-1%20problem%20%2F%20day-DB2777?style=for-the-badge&logo=leetcode&logoColor=white" />
 <img src="https://img.shields.io/badge/lang-C%2B%2B-7C3AED?style=for-the-badge&logo=cplusplus&logoColor=white" />
 
 </div>
