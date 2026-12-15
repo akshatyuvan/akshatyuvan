@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:8b5cf6,100:ec4899&height=210&section=header&text=Akshat%20Yuvan&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Explainable%20ML&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:5b21b6,100:8b5cf6&height=210&section=header&text=Akshat%20Yuvan&fontSize=58&fontColor=ffffff&animation=scaleIn&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Explainable%20ML&descAlignY=58&descSize=18" />
 
 <div align="center">
 
@@ -189,4 +189,4 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:8b5cf6,100:06b6d4&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:5b21b6,100:2e1065&height=120&section=footer" />
