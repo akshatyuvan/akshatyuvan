@@ -1,13 +1,13 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=210&section=header&text=Akshat%20Yuvan&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Explainable%20ML&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:8b5cf6,100:ec4899&height=210&section=header&text=Akshat%20Yuvan&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Explainable%20ML&descAlignY=58&descSize=18" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=760&lines=%3E+loading+weights...+done;%3E+building+LLM+agents+that+check+their+own+work;%3E+auditing+models+for+leakage+%26+shortcuts;%3E+shipping+ML+to+production+with+Kafka+%2B+Docker" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=%3E+loading+weights...+done;%3E+building+LLM+agents+that+check+their+own+work;%3E+auditing+models+for+leakage+%26+shortcuts;%3E+shipping+ML+to+production+with+Kafka+%2B+Docker" alt="typing" />
 
 <a href="https://linkedin.com/in/akshat-yuvan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:akshatyuvan.work@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:akshatyuvan.work@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://orcid.org/0009-0006-8901-168X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Open%20to-ML%20Engineer%20%C2%B7%20Applied%20Scientist%20%C2%B7%20SDE-22C55E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Open%20to-ML%20Engineer%20%C2%B7%20Applied%20Scientist%20%C2%B7%20SDE-F59E0B?style=for-the-badge&logo=rocket&logoColor=white" />
 
 </div>
 
@@ -189,4 +189,4 @@ macro F0.5 `0.973` · `2.3×10¹³` pairs → `12.1` candidates per entity · re
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:302b63,100:0f0c29&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:8b5cf6,100:06b6d4&height=120&section=footer" />
